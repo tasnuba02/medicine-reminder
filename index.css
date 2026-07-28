@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Lexend', sans-serif;
+  }
+  *:focus-visible {
+    outline: 2px solid #2E8F81;
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-capsule bg-teal-600 px-5 py-2.5 text-sm font-semibold text-white shadow-soft transition hover:bg-teal-700 active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-capsule border border-teal-200 bg-white px-5 py-2.5 text-sm font-semibold text-teal-700 shadow-soft transition hover:bg-teal-50 active:scale-[0.98];
+  }
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-capsule bg-coral-500 px-5 py-2.5 text-sm font-semibold text-white shadow-soft transition hover:bg-coral-700 active:scale-[0.98];
+  }
+  .input-field {
+    @apply w-full rounded-xl border border-teal-100 bg-white px-4 py-2.5 text-sm text-ink placeholder:text-ink/40 shadow-soft transition focus:border-teal-400;
+  }
+  .card {
+    @apply rounded-xl2 border border-teal-100/70 bg-white shadow-card;
+  }
+  .label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-teal-700/80;
+  }
+}
